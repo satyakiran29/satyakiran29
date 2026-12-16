@@ -101,7 +101,7 @@
         <rect x="380" y="214" rx="6" ry="6" width="58" height="10" fill="#F59E0B" filter="url(#barGlow)" />
 
         <text x="872" y="226" text-anchor="end" fill="#94A3B8" font-size="13" font-weight="700"
-              font-family="ui-sans-serif, system-ui">14.04%</text>
+              font-family="ui-sans-serif, system-ui">14.05%</text>
       
 
         <circle cx="56" cy="254" r="5" fill="#38BDF8" opacity="0.95"/>
